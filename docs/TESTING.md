@@ -31,7 +31,7 @@ export FASTDDS_BUILTIN_TRANSPORTS=UDPv4
 ros2 launch multi_robot_bringup phase5.launch.py headless:=false visual_markers:=true
 ```
 
-The coordinator starts automatically. Use `coordinate:=false` to inspect the two stacks in Gazebo without dispatching goals. Blue marks robot 1 and orange marks robot 2 when the visual markers are enabled. The [recorded demo](../media/two-robots-goals.mp4) labels approximate shared-map targets with actual action outcomes. Its [goal event log](../results/demo-goals.csv) records assigned, reached and cancelled goals over the full visual run. The optional `scripts/record-gazebo.py` captures the Gazebo window from a graphical X11 or XWayland session. It uses `xwininfo`, OpenCV and an H.264 encoder. Pass the launch log and an output MP4 path while the demo is running.
+The coordinator starts automatically. Use `coordinate:=false` to inspect the two stacks in Gazebo without dispatching goals. Blue marks robot 1 and orange marks robot 2 when the visual markers are enabled. In the [recorded demo](../media/two-robots-goals.mp4), the Gazebo camera shows simulated motion. The separate shared-map panel plots each requested goal as a cross and each robot's estimated pose as a dot. The captions show the actual Nav2 action outcomes. The [goal event log](../results/demo-goals.csv) records assignments, successes and cancellations over the full visual run. The optional `scripts/record-gazebo.py` captures the Gazebo window from a graphical X11 or XWayland session. It uses `xwininfo`, OpenCV and an H.264 encoder. Pass the launch log and an output MP4 path while the demo is running.
 
 ## Repeat the benchmark
 

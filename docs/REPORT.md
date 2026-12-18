@@ -24,7 +24,7 @@ The coordinated pair reached the fixed coverage target sooner and had less dupli
 
 ![Estimated tracks and assigned goals from a coordinated trial](../media/coordinated-robot-routes.png)
 
-The track figure shows a separate two-robot run. The [annotated Gazebo recording](../media/two-robots-goals.mp4) illustrates the difference between a requested target and a confirmed Nav2 arrival. A robot can receive another goal after arrival, and a pause can also occur during replanning or recovery.
+The track figure shows a separate two-robot run. The [annotated Gazebo recording](../media/two-robots-goals.mp4) places requested targets and estimated robot poses in a shared-map panel beside the Gazebo camera. A robot can receive another goal after Nav2 confirms arrival, and a pause can also occur during replanning or recovery.
 
 ## Limitations
 
