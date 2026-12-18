@@ -1,0 +1,6 @@
+team_coordinator:
+  ros__parameters:
+    robots: [robot1, robot2]
+    spawn_x: [-3.0, 1.0]
+    spawn_y: [-2.0, 2.6]
+    spawn_yaw: [0.0, 0.0]

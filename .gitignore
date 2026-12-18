@@ -1,0 +1,9 @@
+/build/
+/install/
+/log/
+/.venv/
+/results/local/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage

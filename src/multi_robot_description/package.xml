@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>multi_robot_description</name>
+  <version>0.0.0</version>
+  <description>Robot models and sensor descriptions for the multi-robot exploration project.</description>
+  <maintainer email="maintainer@example.invalid">Project maintainers</maintainer>
+  <license>UNLICENSED</license>
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>
